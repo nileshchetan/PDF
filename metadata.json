@@ -1,0 +1,6 @@
+{
+  "name": "Image to PDF Converter",
+  "description": "Convert up to 500 images into one high-quality PDF directly in your browser without quality loss or unnecessary compression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
